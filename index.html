@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Quiz Amizade</title>
+        <meta name="description" content="Um quiz interativo">
+        <style>
+            h1 {
+                color: red;
+                font-size: 70px;
+            }
+            p {
+                color: blue;
+            }
+        </style>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Quiz interativo: <abbr title="é o processo de encontrar e corrigir erros (bugs) no código-fonte, tudo bem eu tambem não sabia :)">Debugando</abbr> nossa Amizade</h1>
+            <p style="color: yellow;">Responda e veja se nossa amizade roda lisa ou só vive cheia de bug!</p>
+        </header>
+        <main>
+            <!--introdução-->
+            <section>
+                <h2><em>Sobre esse quiz</em></h2>
+                <p><b>Esse não é só mais um quiz qualquer. Aqui não adianta saber programar, decorar código ou sair chutando resposta.</p>
+                <p>A ideia é simples:ver se você realmente me conhece ou se nossa amizade tá rodando só na base do improviso.</p>
+                <p>Cada pergunta foi pensada com base em momentos, manias e situações que só quem presta atenção vai acertar.</p>
+                <p>Então responde na moral… porque aqui não tem Google, nem Stack Overflow pra te salvar.</p>
+                <p>No final, você vai descobrir se nosso código compila liso ou se tá cheio de bug escondido.</p>
+                <p>Boa sorte… você vai precisar.</p>
+            </section>
+            <!--pergunta 1 multipla escolha-->
+            <section>
+                <h2>Pergunta 1: Em qual dia da semana a gente sempre se reunia pra jogar <abbr title="Dica: tinhamos um grupo com esse nome…">?</abbr></h2>
+                <form>
+                    <input type="radio" value="resposta 01" id="p1A" name="Pergunta 1">
+                    <label for="p1A">Terça-feira<br></label>
+                    <input type="radio" value="resposta 02" id="p1B" name="Pergunta 1">
+                    <label for="p1B">Quarta-feira<br></label>
+                    <input type="radio" value="resposta 03" id="p1C" name="Pergunta 1">
+                    <label for="p1C">Quinta-feira<br></label>
+                    <input type="radio" value="resposta 04" id="p1D" name="Pergunta 1">
+                    <label for="p1D">Sexta-feira<br></label>
+                </form>
+            </section>
+            <!--pergunta 2 texto-->
+            <section>
+              <h2>Pergunta 2: Qual era o nome da nossa primeira seita <abbr title="Dica: como ousas falar assim com os...">?</abbr></h2> 
+              <form>
+              <input type="text" id="p2" name="Pergunta 2" placeholder="Digite sua resposta..."> 
+              </form>
+            </section>
+            <!--Pergunta 3 senha-->
+            <section>
+                <h2>Pergunta 3: A senha é o carro mais potente da nossa sala <abbr title="Dica: eu sei que tu sabe ;)">?</abbr></h2>
+                <form>
+                    <input type="password" id="p3" name="Pergunta 3" placeholder="Digite uma senha...">
+                </form>
+            </section>
+            <!--Pergunta 4 data-->
+            <section>
+                <h2>Pergunta 4: Coloque a data que a gente se conheceu <abbr title="Dica: foi no primeiro dia de aula">?</abbr></h2>
+                <form>
+                    <input type="date" id="p4" name="Pergunta 4">
+                </form>
+            </section>
+            <!--Pergunta 5 seleção multipla escolha-->
+            <section>
+                <h2>Pergunta 5: Qual desses filmes eu te chamei pra ver, mas você NÃO foi comigo <abbr title="Dica: pode escolher mais de um">?</abbr></h2>
+                <form>
+                    <input type="checkbox" value="resposta 01" id="p5A" name="Pergunta 5">
+                    <label for="p5A">Aranhaverso</label>
+                    <input type="checkbox" value="resposta 02" id="p5B" name="Pergunta 5">
+                    <label for="p5B">Morbius</label>
+                    <input type="checkbox" value="resposta 03" id="p5C" name="Pergunta 5">
+                    <label for="p5C">Guardiões vol.3</label>
+                    <input type="checkbox" value="resposta 04" id="p5D" name="Pergunta 5">
+                    <label for="p5D">Kong vs Godzilla</label>
+                </form>
+            </section>
+            <!--Pergunta 6 upload-->
+            <section>
+                <h2>Pergunta 6: Qual arquivo melhor representa a nossa amizade <abbr title="Dica: você só tem uma foto nossa… e já fez algo além disso \[T]/">?</abbr></h2>
+                <form>
+                    <input type="file" id="p6" name="Pergunta 6">
+                </form>
+            </section>
+            <!--Pergunta 7 menu suspenso-->
+            <section>
+                <h2>Pergunta 7: Qual foi o primeiro jogo que você me deu de presente <abbr title="kkkk sla mano te vira">?</abbr></h2>
+                <form>
+                    <select name="pergunta 7" id="p7">
+                    <option value="nada"></option>
+                    <option value="resposta 1">Letal Company</option>
+                    <option value="resposta 2">Action Squad</option>
+                    <option value="resposta 3">Castle Crashers</option>
+                    <option value="resposta 4">Detroid</option>
+                    <option value="resposta 5">the Florest</option>
+                    <option value="resposta 6">Skul</option>
+                    <option value="resposta 7">Superfighters</option>
+                    <option value="resposta 8">Minecraft</option>
+                    <option value="resposta 9">The escapists</option>
+                    </select>
+                </form>
+            </section>
+            <!--Pergunta 8 imagem-->
+            <section>
+                <h2>Pergunta 8: Por qual tunel o trem passou <abbr title="Direita ou Esqueda">?</abbr></h2>
+                <figure>
+                <img src="./imagem/trem.jpeg" alt="imagem de dois tuneis de trem">
+                <figcaption>Figura 1: imagem de dois tuneis</figcaption>
+                </figure>
+                <form>
+                    <input type="text" id="p8" name="Pergunta 8" placeholder="Digite sua resposta...">
+                </form>
+            </section>
+            <!--Tabela de Pontuação-->
+             <section>
+                <h2>Tabela de Pontuação</h2>
+                <details>
+                    <summary>Clique aqui para ver sua pontuação</summary>
+                    <ol>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>pontuação</th>
+                            <th>avaliação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <td>0</td>
+                        <td>Você não me conhece NADA… sinceramente, quem é você? 💀</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>Lamentável… isso aqui foi difícil de assistir</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Você tem certeza que a gente já viveu coisa junto?</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Eu tô começando a achar que você confundiu comigo com outra pessoa…</td>
+                    </tr>
+                     <tr>
+                        <td>4</td>
+                        <td>Ok… isso foi suspeitamente mediano, não sei o que pensar</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Bom… já dá pra considerar amizade de verdade</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Você me conhece bem… isso já tá ficando suspeito</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Você me conhece muito bem… eu deveria me preocupar?</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Você sabe coisa demais… isso é preocupante</td>
+                    </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">boa sorte na proxima</td>
+                        </tr>
+                    </tfoot>
+                </table>
+                </ol>
+                </details>
+            </section>
+            <!--Lista de Respostas-->
+            <section>
+                <h2>Verifique suas Respostas</h2>
+                <details>
+                    <summary>clique aqui para ver as respostas do quiz</summary>
+                <ol>
+                    <li>Quinta-feira</li>
+                    <li>Filhos de Thanos</li>
+                    <li>Bugatti</li>
+                    <li>04/02/2019</li>
+                    <li>Aranhaverso</li>
+                    <li>Eu e tu em Anor londor</li>
+                    <li>Skul</li>
+                    <li>Esquerda</li>
+                </ol>
+                </details>
+            </section>
+            <!--Formulario de Feedback-->
+            <section>
+                <h2>nos dê o seu feedback</h2>
+                <form>
+                    <fieldset>
+                        <legend>informações de contato</legend>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome"><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"><br>
+                    <label for="comentarios">comentários:</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="4" cols="50" placeholder="Digite seus comentarios aqui..."></textarea>
+                    <button onclick="alert ('FEEDBACK ENVIADO')">Envie o feedback</button>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>&copy Quiz de programadores.Todos os direitos reservados</p>
+            <p>Para conhecer outros quizzes <a href="https://google.com" target="_blank">clique aqui</a></p>
+        </footer>
+    </body>
+</html>
